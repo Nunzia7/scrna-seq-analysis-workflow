@@ -1,0 +1,19 @@
+# Input data and generated results
+data/
+results/
+config.R
+samples.csv
+*.rds
+*.h5
+*.h5ad
+*.bam
+*.bai
+*.fastq
+*.fastq.gz
+
+# Local R state
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+.DS_Store
